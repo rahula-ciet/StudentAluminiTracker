@@ -1,0 +1,11 @@
+struct Alumni {
+    int alumniID;
+    std::string name;
+    std::string department;
+    int graduationYear;
+    std::string occupation;
+    Alumni* next;
+
+    Alumni(int id, std::string n, std::string dept, int year, std::string occ)
+        : alumniID(id), name(n), department(dept), graduationYear(year), occupation(occ), next(nullptr) {}
+};
